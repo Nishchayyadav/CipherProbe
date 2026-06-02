@@ -1,0 +1,142 @@
+[
+    {
+        "rounds": 1,
+        "model": "logistic",
+        "bitwise_acc": 0.75145625,
+        "hamming_dist": 7.9534,
+        "mi": null
+    },
+    {
+        "rounds": 1,
+        "model": "mlp",
+        "bitwise_acc": 0.613290625,
+        "hamming_dist": 12.3747,
+        "mi": null
+    },
+    {
+        "rounds": 1,
+        "model": "cnn",
+        "bitwise_acc": 0.72011875,
+        "hamming_dist": 8.9562,
+        "mi": null
+    },
+    {
+        "rounds": 1,
+        "model": "mine",
+        "bitwise_acc": null,
+        "hamming_dist": null,
+        "mi": 0.03359542787075043
+    },
+    {
+        "rounds": 2,
+        "model": "logistic",
+        "bitwise_acc": 0.498353125,
+        "hamming_dist": 16.0527,
+        "mi": null
+    },
+    {
+        "rounds": 2,
+        "model": "mlp",
+        "bitwise_acc": 0.5072625,
+        "hamming_dist": 15.7676,
+        "mi": null
+    },
+    {
+        "rounds": 2,
+        "model": "cnn",
+        "bitwise_acc": 0.51159375,
+        "hamming_dist": 15.629,
+        "mi": null
+    },
+    {
+        "rounds": 2,
+        "model": "mine",
+        "bitwise_acc": null,
+        "hamming_dist": null,
+        "mi": 0.0010276399552822113
+    },
+    {
+        "rounds": 3,
+        "model": "logistic",
+        "bitwise_acc": 0.500603125,
+        "hamming_dist": 15.9807,
+        "mi": null
+    },
+    {
+        "rounds": 3,
+        "model": "mlp",
+        "bitwise_acc": 0.49960625,
+        "hamming_dist": 16.0126,
+        "mi": null
+    },
+    {
+        "rounds": 3,
+        "model": "cnn",
+        "bitwise_acc": 0.499325,
+        "hamming_dist": 16.0216,
+        "mi": null
+    },
+    {
+        "rounds": 3,
+        "model": "mine",
+        "bitwise_acc": null,
+        "hamming_dist": null,
+        "mi": -0.0004150085151195526
+    },
+    {
+        "rounds": 4,
+        "model": "logistic",
+        "bitwise_acc": 0.499659375,
+        "hamming_dist": 16.0109,
+        "mi": null
+    },
+    {
+        "rounds": 4,
+        "model": "mlp",
+        "bitwise_acc": 0.49925625,
+        "hamming_dist": 16.0238,
+        "mi": null
+    },
+    {
+        "rounds": 4,
+        "model": "cnn",
+        "bitwise_acc": 0.499115625,
+        "hamming_dist": 16.0283,
+        "mi": null
+    },
+    {
+        "rounds": 4,
+        "model": "mine",
+        "bitwise_acc": null,
+        "hamming_dist": null,
+        "mi": 5.945563316345215e-05
+    },
+    {
+        "rounds": 5,
+        "model": "logistic",
+        "bitwise_acc": 0.4991125,
+        "hamming_dist": 16.0284,
+        "mi": null
+    },
+    {
+        "rounds": 5,
+        "model": "mlp",
+        "bitwise_acc": 0.499309375,
+        "hamming_dist": 16.0221,
+        "mi": null
+    },
+    {
+        "rounds": 5,
+        "model": "cnn",
+        "bitwise_acc": 0.49916875,
+        "hamming_dist": 16.0266,
+        "mi": null
+    },
+    {
+        "rounds": 5,
+        "model": "mine",
+        "bitwise_acc": null,
+        "hamming_dist": null,
+        "mi": 0.00010974705219268799
+    }
+]
